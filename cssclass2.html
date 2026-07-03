@@ -1,0 +1,176 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="cssclass1.css">
+        <style>
+             li{
+                color: red;
+            }
+            .fonts,li#fonts{
+                font-size: 12px;
+            }
+             .fonts,li#fonts::before{
+                content: "Welcome";
+            }
+            /* li#fonts{
+                font-size: 20px;
+            } */
+             div.button button{
+                display: inline;
+                cursor: pointer;
+             } 
+             div.button button:hover{
+                background-color: green;
+                color: white;
+                /* transform: scale(1.5); */
+                transition: all 2s ease-in;
+             }
+             h2{
+                text-align: center;
+                letter-spacing: 5px;
+                word-spacing: 20px;
+                font-size: 2rem;
+                text-indent: 20px;
+                font-weight: 900;
+             }
+             .mp{
+                margin: 10px;
+                padding: 10px;
+                border: 1px solid black;
+                width: 300px;
+                height: 100px;
+                /* min-width: ; */
+                background: #000000;
+         /* background-color: grey; */
+                background: url("image.png") no-repeat;
+                /* background-repeat: no-repeat; */
+                 /* background-size: 100%;contain,cover/: 100%; */
+                 /* background-position:center; */
+                 /* border-width: 1px;
+                 border-style: dashed;
+                 border-color: red; */
+                 /* display: none; */
+                 /* visibility: hidden; */
+             }
+             li{
+                color: green;
+             }
+             .mp p{
+                text-decoration: underline;
+                color: wheat;
+             }
+             .list-style li{
+                list-style: circle;
+             }
+             .list-style{
+                position: absolute; /* relative,absolute,fixed */
+                top: 20px;
+                left: 150px;
+             }
+             body{
+                height: 200vh;
+             }
+             nav{
+                background-color:burlywood;
+                position:fixed;
+                left: 70%;
+             }
+             nav a{
+                color: white;   
+                padding-left: 20px;
+             }
+             .flex{
+                display: flex;
+                gap:10px;
+                justify-content: space-around;
+                align-items: center;
+             }
+             .grid{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+             }
+             .overflow{
+                width: 100px;
+                border: 1px solid black;
+                overflow:scroll;
+             }
+             /* mobile - below 767px
+             tab - 768px to 1024
+             desktop - above1024 - */
+             @media (min-width:768px) and (max-width:1024px) { 
+                .mp p{
+                    text-decoration: underline;
+                    color: aqua;
+                }
+             }
+             @media (max-width:767px) { 
+                .mp p{
+                    text-decoration: underline;
+                    color: red;
+                }
+             }
+             h1{
+                display: flex;
+                justify-content: center;
+             }
+             img{
+                width:500px;
+             }
+        </style>
+    </head>
+    <body>
+        <h2>Css</h2>
+        <nav><a href="Home">Home </a><a href="Contact">Contact</a><a href="About">About</a><a href="">lorem</a></nav>
+        <ul class="list-style">
+        <li style="color: aqua;">Inline -> within the tag</li>
+        <li>Internal -> with in the page and in style tag inside header</li>
+        <li>External -> external page and connect by link tag</li>
+        </ul>
+        <h2>Units</h2>
+        <ul>
+            <li class="fonts">px -> pixels</li>
+            <li id="fonts">rem -> 1 rem = 16px </li>
+            <li>percentage</li>
+            <li>vw -> viewport width</li>
+            <li>vh -> viewport height</li>
+        </ul>
+        <h2>Structure Structure</h2>
+        <li>
+            selector{
+                property: value
+            }
+        </li>
+        <li>selector -> htmltag,class,id,psuedo elements,*</li>
+        <div class="mp">
+            <p>Welcome</p>
+        </div>
+        <div class="button">
+            <button>one</button>
+            <button>two</button>
+        </div>
+        <div class="flex">
+            <div>
+                <p>logo</p>
+            </div>
+            <div>
+                <p>home<br> page</p> 
+                <p>about</p>
+            </div>
+              
+            <p>contact</p>
+        </div>
+        <div class="grid">
+
+            <p>home<br> page</p> 
+            <p>about</p>
+            <p>contact</p>
+        </div>
+        <h2>OVERFLOW</h2>
+        <div class="overflow">
+            <p>dawfdwfewrgrewgergethgtehbtebry</p>
+        </div>
+    </div>
+    <h1>Lorem ipsum dolor sit.</h1>
+    <img src="./attachments/smiling-man-with-laptop-pointing-on-transparent-background-png.webp">
+    </body>
+</html>

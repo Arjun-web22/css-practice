@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="cssclass1.css">
+        <style>
+             li{
+                color: red;
+            }
+            .fonts,li#fonts{
+                font-size: 12px;
+            }
+             .fonts,li#fonts::before{
+                content: "Welcome";
+            }
+            /* li#fonts{
+                font-size: 20px;
+            } */                  
+             div.button button{
+                display: inline;
+             }
+             h2{
+                text-align: center;
+                letter-spacing: 5px;
+                word-spacing: 20px;
+                font-size: 2rem;
+                text-indent: 20px;
+                font-weight: 900;
+             }
+             .mp{
+                margin: 10px;
+                padding: 10px;
+                border: 1px solid black;
+                width: 300px;
+                height: 100px;
+                min-width: ;
+             }
+        </style>
+    </head>
+    <body>
+        <h2>Css</h2>
+        <ul>
+        <li style="color: aqua;">Inline -> within the tag</li>
+        <li>Internal -> with in the page and in style tag inside header</li>
+        <li>External -> external page and connect by link tag</li>
+        </ul>
+        <h2>Units</h2>
+        <ul>
+            <li class="fonts">px -> pixels</li>
+            <li id="fonts">rem -> 1 rem = 16px </li>
+            <li>percentage</li>
+            <li>vw -> viewport width</li>
+            <li>vh -> viewport height</li>
+        </ul>
+        <h2>Structure Structure</h2>
+        <li>
+            selector{
+                property: value
+            }
+        </li>
+        <li>selector -> htmltag,class,id,psuedo elements,*</li>
+        <div class="button">
+            <button>one</button>
+            <button>two</button>
+        </div>
+        <div class="mp">
+            <p>Welcome</p>
+        </div>
+    </body>
+</html>

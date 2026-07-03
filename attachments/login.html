@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Login Card</title>
+</head>
+<body>
+    <div class="bg-slate-300 w-full h-full absolute flex justify-center items-center">
+        <section class="bg-white w-90 h-90 rounded-lg shadow-lg hover:transition hover:ease hover:scale-105"> 
+            <div class="flex flex-col items-center gap-2 mt-5">
+            <h1 class="font-bold text-xl">Welcome Back!</h1>
+            <p class="flex items-center text-slate-400">Login to your account</p>
+            </div>
+            <div class="flex flex-col items-center gap-4 pt-4 [&>label]:bg-transparent [&>label]:border [&>label]:border-slate-300 [&>label]:rounded-lg [&>label]:pt-2 [&>label]:pl-10 [&>label]:pb-2 [&>label]:pr-10">
+            <label for="uname" class="flex flex-rows gap-4"><img src="user_icon_149851.webp"class="w-[20px] h-[20px] relative top-[3px]"><input type="text" placeholder="Username" name="uname" id="uname" class="bg-transparent outline-none"></label>
+            <label for="pass" class="flex flex-rows gap-4"><img src="pngtree-black-iron-lock-icon-image_1145477.jpg " class="w-[20px] h-[20px] relative top-[3px]"><input type="password" placeholder="Password" name="pass" id="pass" class="bg-transparent outline-none"></label>
+            </div>
+            <div class="relative left-[35px] mt-4"><a href=""class=" text-blue-700">Forgot Password?</a></div>
+            <div class="flex flex-col items-center gap-3 mt-4">
+            <button class="text-white bg-blue-700  pt-2 pl-31 pr-31 pb-2 border-blue-700 rounded-lg hover: transition hover:ease-out hover:scale-105 active:scale-95">Login</button>
+            <p class="text-slate-400">Don't have an account? <a href=""class="text-blue-700">Sign up</a></p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

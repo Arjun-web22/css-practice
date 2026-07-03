@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .block button{
+            display: block;
+        }
+        .inline button{
+            display: inline;
+        }
+        .inline-block button{
+            display: inline-block;
+        }
+        #div1 p{
+            border:10px solid blueviolet;
+            box-sizing: content-box;
+            width: 400px;
+            height: 300px;   
+            /* padding: 50px; */
+        }
+        #div2 p{
+            border:10px solid blueviolet;
+            box-sizing: border-box;
+            width: 400px;
+            height: 300px;   
+            /* padding: 50px; */
+        }
+    </style>
+</head>
+<body>
+    <div class="block">
+        <button>yes</button>
+        <button>no</button>
+    </div><br>
+    <div class="inline">
+        <button>yes</button>
+        <button>no</button>
+    </div>
+    <div class="inline-block">
+        <button>yes</button>
+        <button>no</button>
+    </div>
+    <div id="div1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit eum accusamus molestiae inventore laboriosam quis animi suscipit, blanditiis id asperiores alias adipisci voluptate a incidunt fuga quasi in omnis reiciendis exercitationem! Laboriosam labore impedit ut in quisquam, cupiditate delectus, eligendi dolorem neque, velit nam porro? Similique deleniti laudantium natus harum.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure, quisquam.Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet dolore rerum porro adipisci consectetur earum ut totam non voluptatibus ipsa!</p>
+    </div>
+    <div id="div2">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit eum accusamus molestiae inventore laboriosam quis animi suscipit, blanditiis id asperiores alias adipisci voluptate a incidunt fuga quasi in omnis reiciendis exercitationem! Laboriosam labore impedit ut in quisquam, cupiditate delectus, eligendi dolorem neque, velit nam porro? Similique deleniti laudantium natus harum.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure, quisquam.Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet dolore rerum porro adipisci consectetur earum ut totam non voluptatibus ipsa!</p>
+    </div>
+</body>
+</html>

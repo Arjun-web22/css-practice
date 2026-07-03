@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css task1</title>
+    <style>
+        .main{
+            margin: 0;
+            background-color: silver;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+        }
+        .sub-main{
+            background-color:rgb(25, 63, 63);
+            position: absolute;
+            background-image:url(A_large_blank_world_map_with_oceans_marked_in_blue.png);
+            background-size: cover;
+            background-blend-mode:saturation;
+            background-position-x:left;
+            width: 98%;
+            height: 97%;
+            padding: 5px 5px 5px 5px;
+            margin: 5px 5px 5px 5px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .title{
+            color: white;
+            font-weight: bold;
+            display: flex;
+            position: absolute;
+            gap: 10px;
+            left: 60px;
+            top: 50px;
+        }
+        .title img{
+            width: 50px;
+            height: 50px;
+            border-radius: 100%;
+        }
+        nav{
+            position: relative;
+            /* display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr; */
+            display: flex;
+            justify-content:space-around;
+            left:200px;
+            gap:45px;
+            top: 15px;  
+            text-align: center;
+        }
+        nav a{
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        nav a:hover{
+            color: rgb(246, 189, 33);
+            transform: scale(1.1);
+            transition: all 0.4ms ease;
+        }
+        .login{
+            display: grid;
+            grid-template-columns:1fr 1fr;
+            gap: 20px;
+            position: relative;
+            left: 350px;
+        }
+        .login button:hover{
+            transform: scale(1.2);
+            transition: all 0.2ms ease;
+        }
+        .login button{
+            padding: 10px 20px 10px 20px;
+            border-radius: 10px;
+        }
+        .b1{
+            border: 1px solid white;
+            background-color:transparent;
+            color: white;
+            font-weight: 800;
+        }
+        .b2{
+            background-color: darkslategray;
+            color: white;
+            border: 1px solid darkslategray ;
+        }
+        .content{
+            position: absolute;
+            top: 23%;
+            left: 60px;
+        }
+        .head{
+            font-size: 1.8rem;
+            letter-spacing:1.5px;
+        }
+        .para{
+            width:40%;
+            color: white;
+            font-size: 16px;
+            word-spacing: 2.5px;
+        }
+        .search input{
+            width: 40%;
+            padding: 10px 20px 10px 20px;
+            border:1px solid white;
+            border-radius: 15px;
+        }
+        .search button{
+            background-color: rgb(246, 189, 33);
+            padding: 10px 20px 10px 20px;
+            border:1px solid rgb(246, 189, 33);
+            border-radius: 15px;
+            color: white ;
+            position: relative;
+            right: 30px;
+        }
+        div.img{
+            position: relative;
+            top: 25%;
+            right: 60px;
+            width:500px;
+        }
+        .img img{
+            position: absolute;
+            left: 800px;
+            width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="sub-main">
+            <header>
+                <div class="title">
+                    <img src="creative-simple-dragons-silhouettes-logo-stylized-vector-illustrations-simple-dragons-silhouettes-logo-130475058.webp"><p>HubPress</p>
+                    <nav>
+                        <a href="">Search</a>
+                        <a href="">Media List</a>
+                        <a href="">Pitch</a>
+                        <a href="">Alerts</a>
+                        <a href="">Report</a>
+                        <a href="">Pricing</a>
+                    </nav>
+                    <div class="login">
+                        <button class="b1">
+                            Sign in
+                        </button>
+                        <button class="b2">
+                            Sign up
+                        </button>
+                    </div>
+                </div>
+            </header><br>   
+            <section class="content">
+                <div class="head">
+                <h1 style="color:white;">Welcome To</h1>
+                <h1 style="color:rgb(246, 189, 33);">Media Contacts.</h1>
+                </div>
+                <div class="para">
+                    <p>Lorem ipsum dolor sit amet, elit. Debitis dolor molestias explicabo laboriosam assumenda recusandae hic consequuntur quis error, dolore libero non id suscipit possimus!</p>
+                </div><br>
+                <div class="search">
+                     <label><input type="search" placeholder="e.g:your brand competitor,or any tweet keywords" name="search"><button>Search</button></label>
+                </div>
+            </section>
+            <div class="img">
+                <img src="smiling-man-with-laptop-pointing-on-transparent-background-png.webp" alt="lap">
+            </div> 
+        </div>
+        
+</body>
+</html>
